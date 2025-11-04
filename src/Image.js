@@ -1,0 +1,7 @@
+import product from './product';
+
+const Image = () => {
+  return <img src={product.image} />;
+};
+
+export default Image;
